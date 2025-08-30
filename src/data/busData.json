@@ -1,0 +1,54 @@
+{
+  "busRoutes": [
+    {
+      "id": "route1",
+      "name": "Campus Loop",
+      "stops": [
+        {
+          "id": "stop1",
+          "name": "Thrissur KSRTC Bus Stand",
+          "coordinates": { "lat": 10.5197, "lng": 76.2180 },
+          "order": 1
+        },
+        {
+          "id": "stop2",
+          "name": "Sakthan Bus Stand",
+          "coordinates": { "lat": 10.5167, "lng": 76.2142 },
+          "order": 2
+        },
+        {
+          "id": "stop3",
+          "name": "Puzhakkal",
+          "coordinates": { "lat": 10.5531, "lng": 76.2147 },
+          "order": 3
+        },
+        {
+          "id": "stop4",
+          "name": "Mundur",
+          "coordinates": { "lat": 10.5852, "lng": 76.1786 },
+          "order": 4
+        },
+        {
+          "id": "stop5",
+          "name": "Viyyur",
+          "coordinates": { "lat": 10.5456, "lng": 76.2222 },
+          "order": 5
+        }
+      ]
+    }
+  ],
+  "currentBusLocation": {
+    "routeId": "route1",
+    "coordinates": { "lat": 10.5197, "lng": 76.2180 },
+    "currentStopIndex": 0,
+    "direction": "forward",
+    "lastUpdated": "2025-01-27T10:30:00Z"
+  },
+  "estimatedArrivalTimes": {
+    "stop1": "2 minutes",
+    "stop2": "8 minutes",
+    "stop3": "15 minutes",
+    "stop4": "22 minutes",
+    "stop5": "28 minutes"
+  }
+}
